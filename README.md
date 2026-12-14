@@ -1,6 +1,4 @@
 # General Skills
-
-<<<<<<< HEAD
 This repository contains AI skills for study and documents. Each skill has its own README with setup and usage instructions.
 
 ## Skills
